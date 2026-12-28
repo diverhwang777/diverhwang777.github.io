@@ -6,7 +6,8 @@
    "name": "워드 커넥트",
    "title": "워드 커넥트 - 한글 단어 퍼즐 게임",
    "short": "글자를 이어 우리말 단어를 찾는 한글 단어 퍼즐 게임. 150개 레벨과 오늘의 퍼즐을 오프라인으로!",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.watersort",
@@ -21,70 +22,80 @@
    "name": "퀵 브레인",
    "title": "퀵 브레인 - 두뇌 게임 순발력 챌린지",
    "short": "색깔 단어, 암산, 순서 기억까지! 10가지 미니 두뇌 게임과 120개 스테이지로 즐기는 순발력 챌린지",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.nonogram",
    "name": "노노그램",
    "title": "노노그램 - 그림 로직 퍼즐 게임",
    "short": "숫자 힌트로 칸을 채우면 숨은 그림이 나타나는 로직 퍼즐 게임. 그림 100개와 매일 새로운 퍼즐!",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.mungesky",
    "name": "뭉게 날씨모험",
    "title": "뭉게 날씨모험 - 액션 플랫포머 게임",
    "short": "날씨 구슬로 능력 획득! 120레벨 8개 하늘섬을 누비는 귀여운 구름 액션 플랫포머 게임",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.mergepuzzle",
    "name": "머지 퍼즐",
    "title": "머지 퍼즐 - 정원 합치기 머지 게임",
    "short": "같은 아이템을 합쳐 묘목을 황금나무로! 120레벨 퍼즐 모험과 나만의 정원이 있는 오프라인 머지 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.mergenumber",
    "name": "머지 넘버",
    "title": "머지 넘버 - 숫자 합치기 퍼즐 게임",
    "short": "같은 숫자를 합쳐 더 큰 숫자로! 120개 스테이지와 오늘의 도전이 있는 오프라인 숫자 퍼즐 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.memorymatch",
    "name": "메모리 매치",
    "title": "메모리 매치 - 카드 짝 맞추기 게임",
-   "short": "카드 위치를 기억해 짝을 찾는 기억력 게임! 8개 월드 120레벨과 데일리 퍼즐, 광고 없이 오프라인으로",
-   "live": true
+   "short": "카드 위치를 기억해 짝을 찾는 기억력 게임! 8개 월드 120레벨과 매일 새로운 데일리 퍼즐, 오프라인으로",
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.matchthree",
    "name": "매치 쓰리",
    "title": "매치 쓰리 - 보석 3매치 퍼즐 게임",
    "short": "보석을 밀어 같은 색 3개를 한 줄로! 6개 월드 120레벨과 오늘의 도전이 있는 오프라인 퍼즐",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.blockpuzzle",
    "name": "블록 퍼즐",
    "title": "블록 퍼즐 - 오프라인 블록 게임",
    "short": "블록을 끌어다 놓고 줄을 채워 지우는 블록 퍼즐 게임. 120개 스테이지와 오늘의 퍼즐, 와이파이 없이",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.lockedroom",
    "name": "잠긴 방 탈출",
    "title": "잠긴 방 탈출 - 방탈출 퍼즐 게임",
    "short": "서재부터 우주 정거장까지 60개의 방! 단서를 찾고 자물쇠를 푸는 오프라인 방탈출 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.forestmaze",
    "name": "숲의 출구",
    "title": "숲의 출구 - 3D 미로 탈출 게임",
    "short": "1인칭 3D로 숲속 미로를 걸으며 빛나는 출구를 찾는 힐링 미로 탈출 게임. 6개 숲 120레벨",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.duckadventure",
@@ -98,7 +109,8 @@
    "name": "등불지기",
    "title": "등불지기 - 숲속 생존 서바이벌 게임",
    "short": "불씨 하나를 안고 여덟 숲을 건너라! 낮엔 모으고 밤엔 지키는 픽셀 숲속 생존 게임",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.zipzap",
@@ -113,70 +125,80 @@
    "name": "번개 킥오프",
    "title": "번개 킥오프 - 3대3 축구 게임",
    "short": "꾹 눌러 충전하는 번개 슛! 6개 경기장 120레벨을 누비는 3대3 아레나 축구 게임, 오프라인 플레이",
-   "live": true
+   "live": true,
+   "ads": "1.3.0"
   },
   {
    "id": "com.hwang.siterescue",
    "name": "공사장 구출 작전",
    "title": "공사장 구출 작전 - 강아지 구조 플랫포머",
    "short": "120개 공사 현장에 흩어진 강아지를 구하라! 사다리·리프트·스프링을 타는 구출 플랫포머 게임",
-   "live": true
+   "live": true,
+   "ads": "1.7.0"
   },
   {
    "id": "com.hwang.skygrip",
    "name": "하늘벽 클라이머",
    "title": "하늘벽 클라이머 - 클라이밍 게임",
    "short": "홀드를 골라 잡고 하트를 아껴 정상까지! 8개 지역 120레벨과 끝없는 벽이 있는 픽셀 클라이밍 게임",
-   "live": true
+   "live": true,
+   "ads": "1.3.0"
   },
   {
    "id": "com.hwang.prismrush",
    "name": "프리즘 러시",
    "title": "프리즘 러시 - 네온 리듬 러너",
    "short": "비트에 맞춰 탭하고 점프! 8개 지역 120레벨을 질주하는 한 손 리듬 러너 게임",
-   "live": true
+   "live": true,
+   "ads": "1.3.0"
   },
   {
    "id": "com.hwang.pixelstack",
    "name": "픽셀 스택",
    "title": "픽셀 스택 - 보석 블록 퍼즐 게임",
    "short": "떨어지는 보석 블록을 쌓아 줄을 지우는 레트로 픽셀 블록 퍼즐 게임. 120레벨 원정과 오늘의 도전",
-   "live": true
+   "live": true,
+   "ads": "1.5.0"
   },
   {
    "id": "com.hwang.dotrunner",
    "name": "도트 런너",
    "title": "도트 런너 - 레트로 미로 추격 게임",
    "short": "꼬마 광부의 레트로 미로 추격전! 120개 광산에서 보석을 모으고 동굴 괴물을 피하세요",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.dawnhighway",
    "name": "새벽 고속도로",
    "title": "새벽 고속도로 - 자동차 레이싱 게임",
    "short": "차 사이를 아슬아슬 빠져나가는 레트로 레이싱 게임. 120개 스테이지와 끝없는 무한 질주!",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.starguard",
    "name": "별빛 수비대",
    "title": "별빛 수비대 - 레트로 우주 슈팅 게임",
    "short": "별자리 편대가 몰려온다! 6개 우주 지역 120레벨을 누비는 한 손 레트로 우주 슈팅 게임",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.neonbreaker",
    "name": "네온 브레이커",
    "title": "네온 브레이커 - 레트로 벽돌깨기 게임",
    "short": "네온 빛 레트로 벽돌깨기 게임! 8개 지역 120레벨, 포털·번개 벽돌·중력 코어까지 시원하게 부숴요",
-   "live": true
+   "live": true,
+   "ads": "1.4.0"
   },
   {
    "id": "com.hwang.retroace",
    "name": "레트로 에이스",
    "title": "레트로 에이스 - 도트 비행 슈팅 게임",
    "short": "드래그로 피하고 자동 사격! 100스테이지 캠페인과 보스 10종이 있는 도트 비행 슈팅 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.flappyjump",
@@ -198,55 +220,62 @@
    "name": "스택 타워",
    "title": "스택 타워 - 블록 쌓기 타이밍 게임",
    "short": "타이밍 맞춰 탭! 10개 테마 구역과 100개 스테이지, 블록을 하늘 끝까지 쌓는 타이밍 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.spiraldrop",
    "name": "스파이럴 드롭",
    "title": "스파이럴 드롭 - 공 떨어뜨리기 게임",
    "short": "탑을 좌우로 돌려 빈틈으로 쏙! 빨간 발판을 피해 끝없이 떨어지는 한 손 캐주얼 아케이드",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.speedrunner",
    "name": "스피드 러너",
    "title": "스피드 러너 - 3차선 달리기 게임",
    "short": "8개 구역을 달리며 피하고 점프하는 3차선 러너! 미션 43개와 캐릭터 8명을 모아보세요",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.colorgate",
    "name": "컬러 게이트",
    "title": "컬러 게이트 - 색깔 맞추기 게임",
-   "short": "같은 색 문으로 쏙! 120 스테이지와 무한 모드, 광고 없는 오프라인 컬러 반사신경 아케이드",
-   "live": true
+   "short": "같은 색 문으로 쏙! 120 스테이지와 무한 모드가 있는 오프라인 컬러 반사신경 아케이드",
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.raindash",
    "name": "레인 대시",
    "title": "레인 대시 - 장애물 피하기 게임",
-   "short": "하늘에서 쏟아지는 돌멩이와 가시를 손가락 하나로 피하세요! 아슬아슬 콤보가 짜릿한 광고 없는 오프라인 회피 게임",
-   "live": true
+   "short": "하늘에서 쏟아지는 돌멩이와 가시를 손가락 하나로 피하세요! 아슬아슬 콤보가 짜릿한 오프라인 회피 게임",
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.satisfyslice",
    "name": "힐링 슬라이스",
    "title": "힐링 슬라이스 - 비누 자르기 뽁뽁이",
    "short": "비누·뽁뽁이·모래·점토·젤리·호수! 120단계 힐링 여정과 자유 놀이로 손끝 힐링",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.taptycoon",
    "name": "탭 타이쿤",
    "title": "탭 타이쿤 - 방치형 경영 게임",
    "short": "동전을 톡톡! 7개 시대 35가지 사업, 황금 동전·피버·유성우까지 즐기는 방치형 경영 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.bubbleshooter",
    "name": "버블 샷",
    "title": "버블 샷 - 버블 터뜨리기 퍼즐",
-   "short": "120개 스테이지와 무한 모드! 같은 색 버블 3개를 모아 터뜨리는 광고 없는 오프라인 버블 슈팅",
+   "short": "120개 스테이지와 무한 모드! 같은 색 버블 3개를 모아 터뜨리는 오프라인 버블 슈팅",
    "live": true,
    "ads": "1.2.0"
   },
@@ -254,43 +283,49 @@
    "id": "com.hwang.royaldefense",
    "name": "로열 디펜스",
    "title": "로열 디펜스 - 타워 디펜스 게임",
-   "short": "탑을 세우고 특화해 마왕군을 막아라! 6개 지역 120개 전장, 광고 없는 오프라인 타워 디펜스",
-   "live": true
+   "short": "탑을 세우고 특화해 마왕군을 막아라! 6개 지역 120개 전장의 오프라인 타워 디펜스",
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.windbow",
    "name": "바람활 명궁",
    "title": "바람활 명궁 - 양궁 게임",
-   "short": "바람을 읽고 쏜다! 120 레벨 6개 세계의 양궁 모험과 라이벌 대결, 광고 없는 오프라인 게임",
-   "live": false
+   "short": "바람을 읽고 쏜다! 120 레벨 6개 세계의 양궁 모험과 라이벌 대결, 오프라인 양궁 게임",
+   "live": false,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.nyamlive",
    "name": "냠냠 라이브",
    "title": "냠냠 라이브 - 먹방 요리 게임",
    "short": "주문대로 요리하고 타이밍 맞춰 바삭! 귀여운 말랑이의 오프라인 먹방 방송 게임",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.pianotiles",
    "name": "네온비트",
    "title": "네온비트 - 리듬 음악 게임",
-   "short": "음악에 맞춰 네온 타일을 톡톡! 120개 스테이지와 3D 바운스 모드, 광고 없는 리듬 게임",
-   "live": true
+   "short": "음악에 맞춰 네온 타일을 톡톡! 120개 스테이지와 3D 바운스 모드가 있는 리듬 게임",
+   "live": true,
+   "ads": "2.2.0"
   },
   {
    "id": "com.hwang.eggheist",
    "name": "알도둑 대소동",
    "title": "알도둑 대소동 - 알 구출 액션 게임",
    "short": "경비를 따돌리고 갇힌 알을 구해라! 120개 스테이지와 60마리 친구가 기다리는 알 구출 액션",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.smashstars",
    "name": "스매시 스타즈",
    "title": "스매시 스타즈 - 테니스 게임",
    "short": "스와이프 한 번으로 강력한 스매시! 지역마다 규칙이 다른 코트를 여행하는 테니스 액션",
-   "live": true
+   "live": true,
+   "ads": "1.2.0"
   },
   {
    "id": "com.hwang.blockisland",
@@ -305,7 +340,8 @@
    "name": "동네기원 미니바둑",
    "title": "동네기원 미니바둑 - 9줄 바둑 승급전",
    "short": "",
-   "live": false
+   "live": false,
+   "ads": "1.1.0"
   }
  ]
 }
