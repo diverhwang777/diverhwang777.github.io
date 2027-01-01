@@ -54,9 +54,10 @@ ${games.filter(g => g.ads).map(g => `<li>${esc(g.name)} (${g.ads} 버전부터)<
 <h3>앱 권한</h3>
 <p>진동 권한과 함께, 광고를 불러오기 위한 인터넷, 네트워크 상태, 광고 ID 등의 권한을 사용합니다. 위치, 카메라, 연락처, 저장소 권한은 요청하지 않습니다.</p>
 <h3>아동</h3>
-<p>이 게임들은 만 13세 이상을 대상으로 하며, 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<p>아래에 적은 게임을 뺀 나머지 게임은 만 13세 이상을 대상으로 하며, 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<p><b>${games.filter(g => g.ads && g.kids).map(g => esc(g.name)).join(', ')}</b>: 아동도 이용하는 게임이라, 나이를 묻지 않고 모든 이용자를 아동으로 보고 광고를 요청합니다. 광고 ID를 사용하지 않고, 맞춤 광고 없이 모든 연령에 맞는 등급의 광고만 보여 줍니다. 광고를 내보내고 부정 사용을 막기 위해 IP 주소, 앱 세트 ID, 광고 조회와 클릭, 진단 정보는 Google이 처리할 수 있습니다.</p>
 <h2>Privacy policy (summary)</h2><p>Developer: 해피컴퍼니 (Happy Company).</p>
-<p><b>Games with ads</b> (${games.filter(g => g.ads).map(g => `${esc(g.name)} from ${g.ads}`).join(', ')}): the Google Mobile Ads SDK may collect and share IP address (approximate location), device and advertising identifiers, app and ad interactions and diagnostics for advertising, analytics and fraud prevention. Data is encrypted in transit. You can reset or delete your advertising ID in Android settings, and change your consent choice in the game where consent is required. These games are for ages 13 and over.</p>
+<p><b>Games with ads</b> (${games.filter(g => g.ads).map(g => `${esc(g.name)} from ${g.ads}`).join(', ')}): the Google Mobile Ads SDK may collect and share IP address (approximate location), device and advertising identifiers, app and ad interactions and diagnostics for advertising, analytics and fraud prevention. Data is encrypted in transit. You can reset or delete your advertising ID in Android settings, and change your consent choice in the game where consent is required. These games are for ages 13 and over, except: ${games.filter(g => g.ads && g.kids).map(g => esc(g.name)).join(', ')}. Children also play these, so every player is treated as a child: no advertising ID, no personalised ads, and only ads rated for all ages. Google may still process the IP address, app set ID, ad views and clicks and diagnostics to deliver ads and prevent fraud.</p>
 <p><b>Games without ads</b> (the first list above) do not use the internet and do not collect, store on any server, or share personal data. Scores, progress and settings stay on your device and are removed when you uninstall the game. They contain no ads, analytics, purchases or third-party SDKs. The only permission used is vibration.</p>
 </main>
 <footer><a href="/">해피컴퍼니 게임 모음</a></footer>`));
